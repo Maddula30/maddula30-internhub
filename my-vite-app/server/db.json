@@ -1,0 +1,277 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "student@example.com",
+      "password": "student123",
+      "name": "John Doe",
+      "role": "student"
+    },
+    {
+      "id": "u2",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "name": "Prof. Smith",
+      "role": "admin"
+    },
+    {
+      "id": "u1771994122715",
+      "email": "shyam@gmail.com",
+      "password": "123456",
+      "name": "shyam",
+      "role": "student"
+    }
+  ],
+  "internships": [
+    {
+      "id": "i1",
+      "title": "React Developer",
+      "company": "TechCorp",
+      "description": "Build modern React applications with hooks and state management",
+      "category": "frontend",
+      "duration": "3 months",
+      "type": "Remote",
+      "requirements": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
+      "applicants": [
+        {
+          "id": "a1771994100299",
+          "userId": "student-1",
+          "name": "Demo Student"
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "title": "Node.js Backend Dev",
+      "company": "CloudSync",
+      "description": "Develop scalable backend APIs and microservices",
+      "category": "backend",
+      "duration": "3 months",
+      "type": "Remote",
+      "requirements": [
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i3",
+      "title": "Full Stack Engineer",
+      "company": "StartupXYZ",
+      "description": "Build end-to-end web applications from frontend to backend",
+      "category": "fullstack",
+      "duration": "4 months",
+      "type": "Hybrid",
+      "requirements": [
+        "React",
+        "Node.js",
+        "Database Design"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i4",
+      "title": "Vue.js Frontend",
+      "company": "WebStudio",
+      "description": "Create beautiful UI components using Vue 3 and Nuxt",
+      "category": "frontend",
+      "duration": "3 months",
+      "type": "Remote",
+      "requirements": [
+        "Vue.js",
+        "JavaScript",
+        "HTML/CSS"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i5",
+      "title": "Python Backend",
+      "company": "DataTech",
+      "description": "Build robust Python backends with Django and FastAPI",
+      "category": "backend",
+      "duration": "4 months",
+      "type": "Remote",
+      "requirements": [
+        "Python",
+        "Django",
+        "PostgreSQL"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i6",
+      "title": "MERN Stack",
+      "company": "InnovateLab",
+      "description": "MongoDB, Express, React, Node - complete web stack",
+      "category": "fullstack",
+      "duration": "5 months",
+      "type": "On-site",
+      "requirements": [
+        "React",
+        "Express",
+        "MongoDB",
+        "Node.js"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i7",
+      "title": "Angular Developer",
+      "company": "EnterpriseSoft",
+      "description": "Enterprise-level Angular applications with TypeScript",
+      "category": "frontend",
+      "duration": "3 months",
+      "type": "Hybrid",
+      "requirements": [
+        "Angular",
+        "TypeScript",
+        "RxJS"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i8",
+      "title": "Java Backend",
+      "company": "FinanceCore",
+      "description": "Build scalable Java applications for financial systems",
+      "category": "backend",
+      "duration": "4 months",
+      "type": "On-site",
+      "requirements": [
+        "Java",
+        "Spring Boot",
+        "SQL"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i9",
+      "title": "DevOps Engineer",
+      "company": "CloudOps",
+      "description": "Infrastructure, CI/CD, Docker, and Kubernetes",
+      "category": "backend",
+      "duration": "3 months",
+      "type": "Remote",
+      "requirements": [
+        "Docker",
+        "Kubernetes",
+        "AWS"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i10",
+      "title": "Next.js Developer",
+      "company": "ModernWeb",
+      "description": "Build fast, scalable web apps with Next.js and React",
+      "category": "fullstack",
+      "duration": "3 months",
+      "type": "Remote",
+      "requirements": [
+        "Next.js",
+        "React",
+        "Node.js"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i11",
+      "title": "UI/UX Developer",
+      "company": "DesignFlow",
+      "description": "Create stunning user interfaces with modern design tools",
+      "category": "frontend",
+      "duration": "3 months",
+      "type": "Remote",
+      "requirements": [
+        "Figma",
+        "React",
+        "CSS-in-JS"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i12",
+      "title": "Database Engineer",
+      "company": "DataServices",
+      "description": "Optimize and manage large-scale database systems",
+      "category": "backend",
+      "duration": "4 months",
+      "type": "Hybrid",
+      "requirements": [
+        "SQL",
+        "MongoDB",
+        "PostgreSQL"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i13",
+      "title": "GraphQL API Dev",
+      "company": "ApiLabs",
+      "description": "Build modern APIs using GraphQL and Apollo",
+      "category": "backend",
+      "duration": "3 months",
+      "type": "Remote",
+      "requirements": [
+        "GraphQL",
+        "Node.js",
+        "Apollo"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i14",
+      "title": "TypeScript Specialist",
+      "company": "TechPro",
+      "description": "Advanced TypeScript development for scalable applications",
+      "category": "fullstack",
+      "duration": "3 months",
+      "type": "Remote",
+      "requirements": [
+        "TypeScript",
+        "Advanced JavaScript",
+        "OOP"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i15",
+      "title": "Web Performance Optimization",
+      "company": "SpeedForce",
+      "description": "Optimize website performance and user experience",
+      "category": "frontend",
+      "duration": "2 months",
+      "type": "Remote",
+      "requirements": [
+        "Performance Optimization",
+        "React",
+        "Web APIs"
+      ],
+      "applicants": []
+    },
+    {
+      "id": "i16",
+      "title": "Cybersecurity Developer",
+      "company": "SecureNet",
+      "description": "Build secure applications and implement security best practices",
+      "category": "backend",
+      "duration": "4 months",
+      "type": "On-site",
+      "requirements": [
+        "Security",
+        "Authentication",
+        "Encryption"
+      ],
+      "applicants": []
+    }
+  ],
+  "tasks": [],
+  "feedback": [],
+  "progressReports": []
+}
